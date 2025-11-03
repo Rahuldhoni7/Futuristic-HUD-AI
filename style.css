@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  color: cyan;
+}
+#myVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -5;
+}
+
+.hud-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chat-container {
+  width: 600px;
+  height: 500px;
+  border: 2px solid cyan;
+  box-shadow: 0 0 20px cyan;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.input-area {
+  margin-top: 20px;
+  display: flex;
+}
+
+#user-input {
+  flex: 1;
+  padding: 10px;
+  background: black;
+  border: 1px solid cyan;
+  color: cyan;
+}
+
+button {
+  background: cyan;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+#chat-box {
+  height: 400px;
+  overflow-y: auto;
+}
+
+.message {
+  margin: 10px 0;
+}
+
+.user {
+  color: #00ffff;
+}
+
+.bot {
+  color: #00ff99;
+}
